@@ -1,0 +1,8 @@
+Flask
+Flask-SQLAlchemy
+Flask-Migrate
+Flask-JWT-Extended
+flask-smorest
+psycopg2-binary
+python-dotenv
+pytest
