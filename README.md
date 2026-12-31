@@ -17,7 +17,7 @@ AI-powered retail and supply chain intelligence system for Indian grocery stores
 
 ## Tech stack
 
-React + Tailwind CSS | Flask | PostgreSQL + SQLAlchemy | pandas, scikit-learn, XGBoost | PuLP | Docker, AWS, GitHub Actions
+React + Tailwind CSS | Flask | PostgreSQL + SQLAlchemy |Redis | pandas, scikit-learn, XGBoost | PuLP | Docker, AWS, GitHub Actions
 
 ## Repo structure
 
